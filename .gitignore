@@ -1,0 +1,8 @@
+# Only publish the installer, Pages configuration and repository rules.
+/*
+!/install.sh
+!/CNAME
+!/.nojekyll
+!/.gitignore
+!/.codexignore
+!/AGENTS.md

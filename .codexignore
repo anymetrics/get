@@ -1,0 +1,8 @@
+# Only search the site configuration and repository rules by default.
+# The generated installer contains a large embedded archive.
+/*
+!/CNAME
+!/.nojekyll
+!/.gitignore
+!/.codexignore
+!/AGENTS.md
